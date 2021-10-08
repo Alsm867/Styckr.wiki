@@ -2,4 +2,5 @@
 
 
 |users                  |
+|     :---:             |
 |id|integer|pk|increment|
