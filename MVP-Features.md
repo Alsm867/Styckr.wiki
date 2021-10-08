@@ -19,3 +19,17 @@
   * Users can add comments to photos
   * Users can edit their own comments
   * Users can delete their own comments
+Bonus: Favorites
+Bonus: Follows
+Bonus: AWS Upload
+Bonus: Google Maps
+
+# BONUS
+  ### Tags
+    * Users can have a tag on there photos 
+
+  ### Favorites
+    * Users will be able to like(or favorite) a photo
+
+  ### Follows
+    * Users will be able to follow other users
