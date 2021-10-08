@@ -6,30 +6,26 @@
 * Logged-out users are directed to a page displaying several recent questions.
 
 ### Photos
-  * Users can add photos
-  * Users can update their photos
-  * Users can delete their photos
+* Users can add photos
+* Users can update their photos
+* Users can delete their photos
 
 ### Albums
-  * Users can add an album
-  * Users can update their albums
-  * Users can delete their albums
+* Users can add an album
+* Users can update their albums
+* Users can delete their albums
 
 ### Comments
-  * Users can add comments to photos
-  * Users can edit their own comments
-  * Users can delete their own comments
-Bonus: Favorites
-Bonus: Follows
-Bonus: AWS Upload
-Bonus: Google Maps
+* Users can add comments to photos
+* Users can edit their own comments
+* Users can delete their own comments
 
 # BONUS
   ### Tags
-    * Users can have a tag on there photos 
+  * Users can have a tag on there photos 
 
   ### Favorites
-    * Users will be able to like(or favorite) a photo
+  * Users will be able to like(or favorite) a photo
 
   ### Follows
-    * Users will be able to follow other users
+  * Users will be able to follow other users
