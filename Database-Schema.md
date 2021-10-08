@@ -1,6 +1,5 @@
 ![](https://i.imgur.com/BZArnys.png)
 
 
-users
-
+|users                  |
 |id|integer|pk|increment|
