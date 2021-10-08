@@ -3,4 +3,4 @@
 
 |users                  |
 |     :---:             |
-|id|integer|pk|increment|
+|id |integer|pk|increment|
