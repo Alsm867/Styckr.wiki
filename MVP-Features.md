@@ -5,17 +5,17 @@
 * Logged-in users are directed to their profile page which displays their questions.
 * Logged-out users are directed to a page displaying several recent questions.
 
-# Photos
+### Photos
   * Users can add photos
   * Users can update their photos
   * Users can delete their photos
 
-# Albums
+### Albums
   * Users can add an album
   * Users can update their albums
   * Users can delete their albums
 
-# Comments
+### Comments
   * Users can add comments to photos
   * Users can edit their own comments
   * Users can delete their own comments
