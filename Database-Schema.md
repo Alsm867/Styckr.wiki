@@ -1,5 +1,6 @@
 ![](https://i.imgur.com/BZArnys.png)
 
+```js
 Table users {
   id int [pk, increment]
   userName varchar [not null]
@@ -36,3 +37,4 @@ Table albums {
   created_at timestamp
   updatedAt timestamp
 }
+```
